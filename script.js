@@ -1,10 +1,10 @@
 // make sure these match the HTML element names for the ID then class.
 let input = document.querySelector("#name");
-let display = document.querySelector("display");
+let display = document.querySelector(".display");
 console.log(input)
 // This code should be working
 input.addEventListener("input", function () {
-    let name = input.value;
+    const name = input.value;
   display.textContent = name;
 });
 
